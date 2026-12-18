@@ -15,7 +15,6 @@ SRCREV = "65fbb8708528ec58948cc6282de0e07e5160f8fb"
 
 TUNE_CCARGS:remove = "-msse3 -mfpmath=sse"
 
-S = "${WORKDIR}/git"
 FILES:${PN} += "${bindir}/skl /boot"
 RDEPENDS:${PN} = "bash"
 

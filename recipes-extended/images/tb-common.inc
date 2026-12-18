@@ -29,3 +29,6 @@ do_image_wic[depends] += "skl-amdsl:do_deploy"
 # not showing duplicate boot partitions or mounting wrong partitions if done
 # with the use of PARTUUID
 SOURCE_DATE_EPOCH = "1234"
+
+GRUB_PREFIX_PATH = "/grub"
+WICVARS:append = " GRUB_PREFIX_PATH"

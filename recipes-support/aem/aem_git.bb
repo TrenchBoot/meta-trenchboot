@@ -13,8 +13,6 @@ SRC_URI:append = " file://0001-sbin-anti-evil-maid-dump-evt-log-update-for-v4-pa
 SRC_URI = "git://github.com/TrenchBoot/qubes-antievilmaid.git;protocol=https;branch=main"
 SRCREV = "18a0a743462f50363ca83a9946bbc8b399a6e6da"
 
-S = "${WORKDIR}/git"
-
 do_install() {
     install -d "${D}${sbindir}"
     for file in "${S}/sbin"/*; do
